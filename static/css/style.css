@@ -1,0 +1,26 @@
+body {
+      background-color: #f4f6f9;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .sidebar {
+      min-height: 100vh;
+      background: #1e293b;
+    }
+    .sidebar a {
+      color: #cbd5e1;
+      text-decoration: none;
+      display: block;
+      padding: 12px 20px;
+    }
+    .sidebar a:hover, .sidebar a.active {
+      background: #334155;
+      color: #fff;
+    }
+    .topbar {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .card-box {
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
